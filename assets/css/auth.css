@@ -1,0 +1,74 @@
+/**
+ * 4WP Account frontend styles
+ */
+
+.forwp-account-signin-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 5px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    text-align: center;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.forwp-account-signin-btn:hover {
+    background-color: #f5f5f5;
+    border-color: #bbb;
+}
+
+.forwp-account-signin-btn[data-provider="gmail"] {
+    background-color: #4285f4;
+    color: #fff;
+    border-color: #4285f4;
+}
+
+.forwp-account-signin-btn[data-provider="gmail"]:hover {
+    background-color: #357ae8;
+}
+
+.forwp-account-signin-btn[data-provider="facebook"] {
+    background-color: #1877f2;
+    color: #fff;
+    border-color: #1877f2;
+}
+
+.forwp-account-signin-btn[data-provider="facebook"]:hover {
+    background-color: #166fe5;
+}
+
+.forwp-account-signin-btn[data-provider="github"] {
+    background-color: #24292f;
+    color: #fff;
+    border-color: #24292f;
+}
+
+.forwp-account-signin-btn[data-provider="github"]:hover {
+    background-color: #1b1f24;
+}
+
+.forwp-account-signin-btn[data-provider="tiktok"] {
+    background-color: #000;
+    color: #fff;
+    border-color: #000;
+}
+
+.forwp-account-signin-btn[data-provider="tiktok"]:hover {
+    background-color: #333;
+}
+
+.forwp-account-signin {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+
+
+
+
